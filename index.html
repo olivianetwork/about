@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f3eb">
-  <meta name="description" content="オリビア（Aya Hasegawa）のプロフィール。情シスとしてMicrosoft製品で社内を支え、おもてなしの心を大切にしています。">
+  <meta name="description" content="オリビア（Aya Hasegawa）のプロフィール。Microsoft Solutionのインフラ案件に携わるメイドです。">
   <title>オリビア | ITとおもてなし</title>
   <style>
     :root {
@@ -72,15 +72,14 @@
     .about-copy { margin: 0; color: #53635b; font-size: 1.02rem; }
     .about-copy strong { color: var(--green-dark); font-weight: 700; }
 
-    .story { padding: 94px 0 112px; }
-    .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
-    .story-card { min-height: 230px; padding: 30px 32px; border: 1px solid var(--line); background: #ffffff55; }
-    .story-card .number { color: var(--orange); font-family: Georgia, serif; font-size: .83rem; letter-spacing: .12em; }
-    .story-card h3 { margin: 18px 0 10px; font-size: 1.1rem; font-weight: 600; }
-    .story-card p { margin: 0; color: var(--muted); font-size: .91rem; }
-    .story-card.current { border-color: var(--green); background: var(--green); color: white; }
-    .story-card.current .number { color: #f2b28f; }
-    .story-card.current p { color: #e1e9e2; }
+    .details { padding: 94px 0 112px; }
+    .details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+    .detail-card { min-width: 0; padding: 30px 32px; border: 1px solid var(--line); background: #ffffff80; }
+    .detail-card h3 { margin: 0 0 16px; font-size: 1.1rem; font-weight: 600; }
+    .detail-card h4 { margin: 22px 0 8px; color: var(--green); font-size: .9rem; }
+    .detail-card ul { margin: 0; padding-left: 1.3em; color: #53635b; font-size: .91rem; }
+    .detail-card li + li { margin-top: 10px; }
+    .detail-card li { overflow-wrap: anywhere; }
 
     footer { padding: 26px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .72rem; }
     footer .wrap { display: flex; justify-content: space-between; gap: 16px; }
@@ -101,11 +100,11 @@
       .art::after { width: 218px; }
       .label-top { right: 4%; }
       .label-bottom { left: 2%; }
-      .about, .story { padding-block: 68px; }
+      .about, .details { padding-block: 68px; }
       .about-grid { grid-template-columns: 1fr; gap: 24px; }
       .section-heading { margin-bottom: 26px; }
-      .story-grid { grid-template-columns: 1fr; gap: 14px; }
-      .story-card { min-height: 0; padding: 25px; }
+      .details-grid { grid-template-columns: 1fr; gap: 14px; }
+      .detail-card { padding: 25px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -122,7 +121,7 @@
     </a>
     <nav aria-label="メインナビゲーション">
       <a href="#about">プロフィール</a>
-      <a href="#story">これまで</a>
+      <a href="#details">活動・資格</a>
     </nav>
   </header>
 
@@ -131,11 +130,11 @@
       <div class="hero-copy">
         <p class="eyebrow">IT × Hospitality</p>
         <h1 id="hero-title">オリビア<span>Aya Hasegawa</span></h1>
-        <p class="intro">Microsoft製品で社内を支える、情シスのメイドです。テクノロジーにも、おもてなしの心を。</p>
+        <p class="intro">Microsoft Solutionのインフラ案件をデリバリーするメイドです。現在育休中です。</p>
         <a class="button" href="#about">プロフィールを見る <span aria-hidden="true">↓</span></a>
       </div>
       <div class="art" aria-label="ITとおもてなしを表すオリジナルのイラスト" role="img">
-        <span class="orbit-label label-top">INFORMATION SYSTEMS</span>
+        <span class="orbit-label label-top">MICROSOFT SOLUTIONS</span>
         <span class="orbit-label label-bottom">A LITTLE HOSPITALITY</span>
         <span class="spark spark-one" aria-hidden="true">✳</span>
         <span class="spark spark-two" aria-hidden="true">✦</span>
@@ -154,26 +153,56 @@
             <span class="profile-label">お給仕のかたち</span>
             <p class="profile-name">オリビア<small>Aya Hasegawa</small></p>
           </div>
-          <p class="about-copy">情シスとして<strong>Microsoft製品で社内を支える</strong>タイプのお給仕をしているメイドです。もともとは、お酒や紅茶を配膳するタイプのお給仕をしていました。場所や道具が変わっても、人を支える気持ちはそのままに。</p>
+          <div class="about-copy">
+            <p>SIer として Microsoft Solution のインフラ案件をデリバリーするタイプのお給仕をしているメイドですが、現在育休中です。</p>
+            <p>もともとはお酒とか紅茶とかを配膳するタイプのお給仕をしていました。</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="story wrap" id="story" aria-labelledby="story-title">
+    <section class="details wrap" id="details" aria-labelledby="details-title">
       <div class="section-heading">
-        <h2 id="story-title">お給仕のこれまで</h2>
-        <p>MY STORY</p>
+        <h2 id="details-title">活動・資格</h2>
+        <p>MORE ABOUT ME</p>
       </div>
-      <div class="story-grid">
-        <article class="story-card current">
-          <span class="number">NOW</span>
-          <h3>Microsoft製品で、社内を支える</h3>
-          <p>情シスとして、Microsoft製品を通じて社内の人たちをサポートしています。</p>
+      <div class="details-grid">
+        <article class="detail-card">
+          <h3>受賞</h3>
+          <ul>
+            <li>Microsoft MVP for Microsoft Azure (Azure Compute Infrastructure) (2024 年 8 月)</li>
+            <li>Microsoft MVP for Microsoft Azure (Azure Compute Infrastructure) ,Security (Identity &amp; Access) (2025 年 7 月)</li>
+          </ul>
         </article>
-        <article class="story-card">
-          <span class="number">BEFORE</span>
-          <h3>お酒や紅茶をお届けする</h3>
-          <p>以前は、お酒や紅茶を配膳するお給仕をしていました。</p>
+        <article class="detail-card">
+          <h3>試験・資格</h3>
+          <ul>
+            <li>Microsoft Certified: Azure Fundamentals (2020 年 9 月)</li>
+            <li>Microsoft Certified: Azure Administrator Associate (2021 年 6 月)</li>
+            <li>Microsoft 365 Certified: Fundamentals (2021 年 7 月)</li>
+            <li>ITパスポート (2021 年 8 月)</li>
+            <li>Microsoft Certified: Identity and Access Administrator Associate (2023 年 7 月)</li>
+            <li>日本紅茶協会認定ティーインストラクター (2025 年 3 月)</li>
+          </ul>
+        </article>
+        <article class="detail-card">
+          <h3>リンク</h3>
+          <ul><li>X</li></ul>
+          <h4>エンジニアっぽいリンク</h4>
+          <ul>
+            <li>Qiita</li>
+            <li>LinkedIn</li>
+            <li>connpass</li>
+            <li>Wantedly</li>
+          </ul>
+        </article>
+        <article class="detail-card">
+          <h3>音楽活動で出した音源</h3>
+          <ul>
+            <li>Apple Music</li>
+            <li>Amazon Music</li>
+            <li>Spotify</li>
+          </ul>
         </article>
       </div>
     </section>
