@@ -46,19 +46,10 @@
     .button span { font-size: 1.1rem; }
 
     .art { position: relative; display: grid; min-height: 390px; place-items: center; isolation: isolate; }
-    .art::before, .art::after { position: absolute; z-index: -1; border: 1px solid #a9d8d8; border-radius: 50%; content: ""; }
-    .art::before { width: min(360px, 85%); aspect-ratio: 1; }
-    .art::after { width: min(290px, 68%); aspect-ratio: 1; border-color: #f2c5a5; }
     .seal { width: 208px; aspect-ratio: 1; display: grid; align-content: center; justify-items: center; border-radius: 50%; background: var(--green); color: white; box-shadow: 0 18px 50px #087f8c26; text-align: center; }
     .seal small { font-size: .65rem; letter-spacing: .2em; }
     .seal strong { margin-top: 2px; font-family: Georgia, serif; font-size: 4.2rem; font-weight: 400; line-height: 1.2; }
     .seal span { color: #bde8df; font-size: .7rem; letter-spacing: .16em; }
-    .orbit-label { position: absolute; padding: 6px 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--paper); color: var(--muted); font-size: .67rem; letter-spacing: .12em; }
-    .label-top { top: 9%; right: 6%; }
-    .label-bottom { bottom: 8%; left: 3%; }
-    .spark { position: absolute; color: var(--orange); font-family: Georgia, serif; font-size: 1.8rem; }
-    .spark-one { top: 22%; left: 13%; }
-    .spark-two { right: 14%; bottom: 20%; font-size: 1.1rem; }
 
     section { scroll-margin-top: 24px; }
     .about { padding: 92px 0 100px; background: var(--white); }
@@ -96,10 +87,6 @@
       .art { min-height: 310px; grid-row: 1; }
       .seal { width: 170px; }
       .seal strong { font-size: 3.5rem; }
-      .art::before { width: 270px; }
-      .art::after { width: 218px; }
-      .label-top { right: 4%; }
-      .label-bottom { left: 2%; }
       .about, .details { padding-block: 68px; }
       .about-grid { grid-template-columns: 1fr; gap: 24px; }
       .section-heading { margin-bottom: 26px; }
@@ -130,14 +117,9 @@
       <div class="hero-copy">
         <p class="eyebrow">IT × Hospitality</p>
         <h1 id="hero-title">オリビア<span>Aya Hasegawa</span></h1>
-        <p class="intro">Microsoft製品で社内を支えるお給仕と、お酒や紅茶を配膳するお給仕をしてきました。</p>
         <a class="button" href="#about">プロフィールを見る <span aria-hidden="true">↓</span></a>
       </div>
       <div class="art" aria-label="ITとおもてなしを表すオリジナルのイラスト" role="img">
-        <span class="orbit-label label-top">MICROSOFT SOLUTIONS</span>
-        <span class="orbit-label label-bottom">A LITTLE HOSPITALITY</span>
-        <span class="spark spark-one" aria-hidden="true">✳</span>
-        <span class="spark spark-two" aria-hidden="true">✦</span>
         <div class="seal"><small>IT &amp; SERVICE</small><strong>O</strong><span>OLIVIA</span></div>
       </div>
     </section>
